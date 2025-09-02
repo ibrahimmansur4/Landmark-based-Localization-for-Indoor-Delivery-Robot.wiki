@@ -1,5 +1,3 @@
-# Chapter 1: Docker Environment
-
 Welcome to the tutorial for the `Landmark-based-Localization-for-Indoor-Delivery-Robot` project! We're excited to guide you through setting up and understanding this cool project.
 
 Our first stop is understanding how to get the project running on your computer without pulling your hair out over installations. That's where Docker comes in!
